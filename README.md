@@ -2,7 +2,7 @@
 
 # Hi, I'm Junaid Bin Jahangir 👋
 
-### Software Engineer | Full-Stack Developer | CSE Undergraduate
+### Aspiring Software Engineer | Full-Stack Developer | CSE Undergraduate
 
 I build production-oriented web applications and study Data Structures, Algorithms, System Design, and Artificial Intelligence.
 
@@ -19,11 +19,11 @@ I build production-oriented web applications and study Data Structures, Algorith
 I am a Computer Science and Engineering undergraduate at the **International Islamic University Chittagong**, with a strong interest in full-stack development, backend engineering, databases, system design, and AI.
 
 - Building scalable and maintainable full-stack applications
-- Practicing Data Structures and Algorithms
+- Practicing Data Structures and Algorithms in C++
 - Learning system design and software architecture
 - Exploring Artificial Intelligence and Machine Learning
 - Focused on clear, maintainable, production-ready code
-- Seeking opportunities to grow as a Software Engineer
+- Seeking internships and opportunities to grow as a Software Engineer
 
 ---
 
@@ -94,7 +94,7 @@ A role-based workspace for sprint planning, issue tracking, QA reviews, team cha
 ## 🧠 Core Computer Science
 
 ![Data Structures and Algorithms](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-2E86AB?style=for-the-badge)
-![Object-Oriented Programming](https://img.shields.io/badge/Object-Oriented%20Programming-2E86AB?style=for-the-badge)
+![Object-Oriented Programming](https://img.shields.io/badge/Object--Oriented%20Programming-2E86AB?style=for-the-badge)
 ![Database Systems](https://img.shields.io/badge/Database%20Systems-2E86AB?style=for-the-badge)
 ![Computer Networks](https://img.shields.io/badge/Computer%20Networks-2E86AB?style=for-the-badge)
 ![Operating Systems](https://img.shields.io/badge/Operating%20Systems-2E86AB?style=for-the-badge)
@@ -129,13 +129,9 @@ A role-based workspace for sprint planning, issue tracking, QA reviews, team cha
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=junaidr04&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=junaidr04&layout=compact&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=junaidr04&theme=tokyonight&hide_border=true)
 
@@ -148,7 +144,5 @@ A role-based workspace for sprint planning, issue tracking, QA reviews, team cha
 ### 📫 Let's Connect
 
 Open to learning opportunities, collaborative projects, internships, and software engineering roles.
-
-[Email](mailto:jbj.jawad@gmail.com) · [LinkedIn](https://www.linkedin.com/in/junaid-bin-jahangir-70712232a) · [GitHub](https://github.com/junaidr04)
 
 </div>
